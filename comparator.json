@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos513.liminf_ratio_le",
+    "Erdos513.maxTermConstant_le",
+    "Erdos513.erdos_513.variants.upper_bound",
+    "Erdos513.maxTermConstant_lt_tomar"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
